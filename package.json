@@ -1,0 +1,27 @@
+{
+  "name":"@mfe/contracts",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "postbuild": "npm pack"
+
+  },
+  "peerDependencies": {
+    "@angular/core": "^20.0.0",
+    "rxjs": "^7.8.0"
+  },
+  "devDependencies": {
+    "@angular/core": "20.3.25",
+    "rxjs": "^7.8.1",
+    "typescript": "~5.8.0"
+  }
+}
